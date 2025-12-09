@@ -1,16 +1,24 @@
-## Hi there 👋
+<!-- -->
+<h1 align="center"> <code>excedere</code></h1>
 
-<!--
-**excedereo/excedereo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!--  -->
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&center=true&vCenter=true&width=600&lines=Ill+take+you+to+the+moon,+I+promise" alt="Typing SVG" />
+  </a>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  aka<b> Stralitz, indefferentia, Murakami</b><br/>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=excedereo&style=flat-square&label=views" alt="profile views" />
+  <img src="https://img.shields.io/github/followers/excedereo?style=flat-square&label=followers" alt="followers" />
+  <img src="https://img.shields.io/badge/OS-Windows-informational?style=flat-square" alt="os" />
+</p>
+
+---
+| Langs             | 
+|-------------------|
+| C++, JS, Java, Python  |
