@@ -12,13 +12,13 @@
   aka<b> Stralitz, indefferentia, Murakami</b><br/>
 </p>
 
+---
+
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=excedereo&style=flat-square&label=views" alt="profile views" />
   <img src="https://img.shields.io/github/followers/excedereo?style=flat-square&label=followers" alt="followers" />
   <img src="https://img.shields.io/badge/OS-Windows-informational?style=flat-square" alt="os" />
 </p>
 
----
-| Langs             | 
-|-------------------|
-| C++, JS, Java, Python  |
+
+
