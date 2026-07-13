@@ -1,18 +1,10 @@
 <!-- -->
-<h1 align="center"> <code>excedere</code></h1>
+<h1 align="center"> <code>excedereo (excedere)</code></h1>
 
 <!--  -->
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&center=true&vCenter=true&width=600&lines=Тройка+Семерка+Туз+Тройка+Семерка+Дама" alt="Typing SVG" />
-  </a>
+  <h2 align="center"> Тройка Семерка Туз Тройка Семерка дама </h2>
 </p>
-
-<p align="center">
-  aka<b> Stralitz, indefferentia, Murakami</b><br/>
-</p>
-
----
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=excedereo&style=flat-square&label=views" alt="profile views" />
